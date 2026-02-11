@@ -20,27 +20,69 @@ app.mount("/static", StaticFiles(directory=os.path.join(Path(__file__).parent,
           "static")), name="static")
 
 # In-memory activity database
+# Activity database with sports, artistic, and intellectual activities
+# Activity database with sports, artistic, and intellectual activities
 # Initialize the in-memory activity database
 activities = {
-    "Chess Club": {
-        "description": "Learn strategies and compete in chess tournaments",
-        "schedule": "Fridays, 3:30 PM - 5:00 PM",
-        "max_participants": 12,
-        "participants": ["michael@mergington.edu", "daniel@mergington.edu"]
-    },
-    "Programming Class": {
-        "description": "Learn programming fundamentals and build software projects",
-        "schedule": "Tuesdays and Thursdays, 3:30 PM - 4:30 PM",
-        "max_participants": 20,
-        "participants": ["emma@mergington.edu", "sophia@mergington.edu"]
-    },
-    "Gym Class": {
-        "description": "Physical education and sports activities",
-        "schedule": "Mondays, Wednesdays, Fridays, 2:00 PM - 3:00 PM",
-        "max_participants": 30,
-        "participants": ["john@mergington.edu", "olivia@mergington.edu"]
+    {
+        "Chess Club": {
+            "description": "Learn strategies and compete in chess tournaments",
+            "schedule": "Fridays, 3:30 PM - 5:00 PM",
+            "max_participants": 12,
+            "participants": ["michael@mergington.edu", "daniel@mergington.edu"]
+        },
+        "Programming Class": {
+            "description": "Learn programming fundamentals and build software projects",
+            "schedule": "Tuesdays and Thursdays, 3:30 PM - 4:30 PM",
+            "max_participants": 20,
+            "participants": ["emma@mergington.edu", "sophia@mergington.edu"]
+        },
+        "Gym Class": {
+            "description": "Physical education and sports activities",
+            "schedule": "Mondays, Wednesdays, Fridays, 2:00 PM - 3:00 PM",
+            "max_participants": 30,
+            "participants": ["john@mergington.edu", "olivia@mergington.edu"]
+        },
+        "Hockey Club": {
+            "description": "Learn ice hockey skills and compete in matches",
+            "schedule": "Mondays and Thursdays, 4:00 PM - 5:30 PM",
+            "max_participants": 25,
+            "participants": ["alex@mergington.edu"]
+        },
+        "Football Club": {
+            "description": "Soccer training and friendly matches",
+            "schedule": "Tuesdays and Fridays, 3:30 PM - 5:00 PM",
+            "max_participants": 22,
+            "participants": ["james@mergington.edu"]
+        },
+        "Drama Club": {
+            "description": "Perform in theatrical productions and develop acting skills",
+            "schedule": "Wednesdays, 3:30 PM - 5:00 PM",
+            "max_participants": 16,
+            "participants": ["isabella@mergington.edu"]
+        },
+        "Music Band": {
+            "description": "Play instruments and perform in concerts",
+            "schedule": "Mondays and Wednesdays, 4:00 PM - 5:00 PM",
+            "max_participants": 20,
+            "participants": ["lucas@mergington.edu"]
+        },
+        "Robotics Club": {
+            "description": "Build and program robots for competitions",
+            "schedule": "Thursdays, 3:30 PM - 5:30 PM",
+            "max_participants": 15,
+            "participants": ["noah@mergington.edu"]
+        },
+        "Science Club": {
+            "description": "Explore scientific concepts through experiments and projects",
+            "schedule": "Tuesdays, 3:30 PM - 4:30 PM",
+            "max_participants": 18,
+            "participants": ["ava@mergington.edu"]
+        }
     }
-}
+    }
+    
+
 
 
 @app.get("/")
